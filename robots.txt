@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fentiemicheal-lab.github.io/digital-circus-party/sitemap.xml
